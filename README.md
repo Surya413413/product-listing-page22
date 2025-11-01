@@ -1,70 +1,101 @@
-# Getting Started with Create React App
+## Overview
+This project is a fully functional Product Listing Page (PLP) built as part of the Appscrip assignment. It replicates the UI design provided in the Figma file, simulating an e-commerce interface with features like a header (including navigation and search), sidebar filters (e.g., categories, price ranges), a responsive grid of product cards, pagination, and a footer. The page is optimized for SEO, responsiveness across devices (desktop, tablet, mobile), and uses mock data from the Fake Store API for dynamic product loading.
+The goal is to demonstrate front-end skills in HTML, CSS, React.js, with clean code, minimal dependencies, and efficient structure. No heavy frameworks like Bootstrap are used—styling is done with pure CSS.
+Features
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Responsive Design: Adapts to desktop (3+ columns), tablet (2 columns), and mobile (1 column) using CSS media queries and Flexbox/Grid.
+Product Grid: Displays product cards with images, titles, prices, and "Add to Cart" buttons.
+Filters and Search: Sidebar for refining products (e.g., checkboxes for categories, sliders for prices) and a search bar in the header.
+SEO Optimizations: Semantic HTML tags, meta descriptions, alt text for images, and optional schema.org JSON-LD for structured data.
+Dynamic Data: Fetches products from https://fakestoreapi.com/products using Axios in a React useEffect hook.
+Minimal DOM: Avoids unnecessary nesting for performance.
+Deployment: Hosted on Netlify for live access.
 
-## Available Scripts
+### Technologies Used
 
-In the project directory, you can run:
+Frontend: React.js (created with Create React App)
+Styling: Pure CSS (with media queries for responsiveness)
+Data Fetching: Axios (optional, for API integration)
+Version Control: Git and GitHub
+Deployment: Netlify
+Tools: Node.js (v14+), npm, VS Code (with Prettier and ESLint extensions)
 
-### `npm start`
+No additional heavy libraries are used to keep dependencies minimal.
+Setup Instructions
+Prerequisites
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Node.js (v14 or higher) and npm: Download from https://nodejs.org/
+Git: Download from https://git-scm.com/
+A GitHub account
+Optional: Visual Studio Code for editing
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Installation
 
-### `npm test`
+Clone the repository:
+textgit clone https://github.com/yourusername/Appscrip-task-yourname.git
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Navigate to the project directory:
+textcd Appscrip-task-yourname
 
-### `npm run build`
+Install dependencies:
+textnpm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Running Locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Start the development server:
+textnpm start
 
-### `npm run eject`
+Open http://localhost:3000 in your browser (e.g., Google Chrome or Firefox).
+Test responsiveness using browser dev tools (resize window or emulate mobile devices).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Building for Production
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Build the app:
+textnpm run build
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The optimized files will be in the build/ folder.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Usage
 
-## Learn More
+Browsing Products: View the product grid, which loads data from the Fake Store API on page load.
+Filtering: Use the sidebar filters to refine products (implemented with React state for interactivity).
+Search: Enter keywords in the header search bar to filter products dynamically.
+SEO Testing: Use tools like Google's Structured Data Testing Tool to validate markup.
+Debugging: Check console logs for API errors or use React Developer Tools.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+For full design reference, view the Figma file: https://www.figma.com/file/N0Tv7yYLf3kfMLQjUncUlx/Design-Task---PLP?type=design&node-id=0-1&mode=design&t=mEpvVYQ7GInQPxXk-0
+Deployment
+The app is deployed on Netlify. Access the live site at: https://your-netlify-site.netlify.app (replace with your actual URL).
+To deploy yourself:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Sign up for a free Netlify account at https://www.netlify.com/.
+Connect your GitHub repo or drag the build/ folder to Netlify's dashboard.
+Netlify will auto-detect the React app and deploy it.
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Project Structure
+textAppscrip-task-yourname/
+├── public/
+│   ├── index.html          # Main HTML with SEO meta tags
+│   └── assets/             # Images and icons (exported from Figma)
+├── src/
+│   ├── components/
+│   │   ├── Header.js       # Navigation, logo, search bar
+│   │   ├── Filters.js      # Sidebar with filters (checkboxes, sliders)
+│   │   ├── ProductCard.js  # Individual product card component
+│   │   ├── ProductGrid.js  # Grid layout for products
+│   │   └── Footer.js       # Bottom footer
+│   ├── App.js              # Main app component (assembles layout, handles state/API)
+│   ├── App.css             # Global CSS styles and media queries
+│   └── index.js            # React entry point
+├── package.json            # Dependencies and scripts
+├── .gitignore              # Ignores node_modules, etc.
+└── README.md               # This file
+Contributing
+This is an assignment project, so contributions are not expected. However, if forking, ensure to follow the same clean code practices.
+License
+This project is for educational/assignment purposes only. No specific license applies unless specified.
+### Contact
+For questions, reach out via GitHub issues or your assignment evaluator.
+GitHub Repo: https://github.com/yourusername/Appscrip-task-yourname
+Live Demo: https://your-netlify-site.netlify.app (update with actual links)
