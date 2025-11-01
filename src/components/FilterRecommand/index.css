@@ -1,0 +1,148 @@
+/*  Container*/
+.filter-wrapper {
+  margin-top: 20px;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+
+  flex-direction: column;
+}
+
+/* Header Bar*/
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 20px;
+  background-color: #fafafa;
+  border-radius: 8px;
+}
+
+.filter-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.item-count {
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+/* Hide on mobile screens */
+@media (max-width: 768px) {
+  .item-count {
+    display: none;
+  }
+}
+
+
+.toggle-btn {
+  cursor: pointer;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.toggle-btn.show {
+  color: #007bff;
+}
+
+.toggle-btn.hide {
+  color: #ff4d4d;
+}
+
+/* Sort Dropdown  */
+.filter-right {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-label {
+  font-weight: 500;
+}
+
+.dropdown-icon {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dropdown-icon:hover {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  list-style: none;
+  padding: 5px 0;
+  width: 200px;
+  z-index: 10;
+}
+
+.dropdown-menu li {
+  padding: 10px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f3f3f3;
+}
+
+/*Content Layout */
+.content-area {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Sidebar  */
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+/*  Products List  */
+.products-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  flex-grow: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .content-area {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+}
+
+.recommendation-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+  color: #333;
+  text-transform: capitalize;
+}
+
+
